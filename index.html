@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Gogeta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>CALCULADORA DE GOGETA</h1>
+
+        <p>Descubrí cómo cambia Gogeta según el peso ingresado</p>
+
+        <div class="personaje">
+            <img id="imagenGogeta"
+                 src="imagenes/gogeta1.jpg"
+                 alt="Gogeta">
+        </div>
+
+        <div class="datos">
+
+            <label>Ingresá tu altura (cm)</label>
+            <input type="number" id="altura"
+                   placeholder="Ejemplo: 175">
+
+            <label>Ingresá tu peso (kg)</label>
+            <input type="number" id="peso"
+                   placeholder="Ejemplo: 70">
+
+            <button onclick="calcular()">
+                CALCULAR
+            </button>
+
+        </div>
+
+        <h2 id="resultado">Esperando datos...</h2>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
